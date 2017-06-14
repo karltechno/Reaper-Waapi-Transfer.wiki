@@ -7,3 +7,11 @@
 * Select the Wwise object you would like to import into in the extension menu. Then select all of the render items you would like to be imported to the selected wwise object, hit Set Wwise Import Location and their parents will be set to the corresponding Wwise object.
 * When you are ready to render hit Render and Import All and the extension will render and import all of the audio. If there is an error in importing something the render queue project will be re-created with the same Wwise parents.
 * During the import process you can also hit Cancel to stop it - this will not stop the render queue (you will need to do that separately)
+
+# Importing as SFX, Dialog or Music
+## SFX
+* The extension defaults to importing as SFX. If you want to switch back to SFX from another type open the **Import Settings** menu and press **Import as SFX**.
+## Dialog
+* To import as dialog, open the **Import Settings** menu and select the render items you would like to change, click **Import as Dialog** and/or set the dialog language to import as dialog.
+## Music
+* Settings the Wwise parent object of a render item to a **Music Segment** will automatically import the item as music. Change the parent back to something else if you wish to import as SFX or dialog.
