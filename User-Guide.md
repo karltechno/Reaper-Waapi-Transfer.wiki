@@ -12,6 +12,6 @@
 ## SFX
 * The extension defaults to importing as SFX. If you want to switch back to SFX from another type open the **Import Settings** menu and press **Import as SFX**.
 ## Dialog
-* To import as dialog, open the **Import Settings** menu and select the render items you would like to change, click **Import as Dialog** and/or set the dialog language to import as dialog.
+* To import as dialog, open the **Import Settings** menu and select the render items you would like to change, click **Import as Dialog** and/or set the dialog language to the desired language.
 ## Music
 * Settings the Wwise parent object of a render item to a **Music Segment** will automatically import the item as music. Change the parent back to something else if you wish to import as SFX or dialog.
