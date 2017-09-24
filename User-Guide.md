@@ -7,6 +7,8 @@
 * Select the Wwise object you would like to import into in the extension menu. Then select all of the render items you would like to be imported to the selected wwise object, hit Set Wwise Import Location and their parents will be set to the corresponding Wwise object.
 * When you are ready to render hit Render and Import All and the extension will render and import all of the audio. If there is an error in importing something the render queue project will be re-created with the same Wwise parents.
 * During the import process you can also hit Cancel to stop it - this will not stop the render queue (you will need to do that separately)
+* By default, Wwise will place the exported audio files in **Originals/[SFX|Voices|Music]/myfile.wav** however you can specify a sub path below the default location. To do this use the **Set Originals SubPath** option in Import Settings. The extension will remember previously entered sub paths this session.
+* By default, the extension will copy rendered audio files from the specified audio path into the specified Wwise originals folder. If you re-export files with the same name then REAPER will complain that you are overwriting files in it's export folder. You can un-check the **Copy Files to Wwise Originals** and the extension will remove them from the REAPER export path once they have been copied to Wwise originals.
 
 # Importing as SFX, Dialog or Music
 ## SFX
